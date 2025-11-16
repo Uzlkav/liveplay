@@ -225,6 +225,7 @@ The menu translations and language submenu are automatically generated from `loc
 
 ### Menu (`menu.*`)
 - `file`, `newProject`, `openProject`, `saveProject`, `closeProject`, `openProjectFolder`, `exit`
+- `edit`, `preferences`
 - `view`, `toggleDarkMode`, `changeAccentColor`, `fullscreen`, `language`
 - `help`, `about`
 

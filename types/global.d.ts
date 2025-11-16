@@ -38,6 +38,7 @@ declare global {
       onMenuChangeAccentColor: (callback: () => void) => void;
       onMenuChangeLanguage: (callback: (event: any, locale: string) => void) => void;
       onMenuShowAbout: (callback: () => void) => void;
+      onMenuShowPrefs: (callback: () => void) => void;
       openExternal: (url: string) => Promise<void>;
       updateMenuLanguage: (locale: string) => Promise<{ success: boolean }>;
       getSystemLocale: () => Promise<string>;

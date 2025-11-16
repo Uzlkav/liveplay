@@ -736,6 +736,8 @@ const menuTranslations = Object.entries(localeFiles).reduce((acc, [code, data]) 
     closeProject: data.menu.closeProject,
     openProjectFolder: data.menu.openProjectFolder,
     exit: data.menu.exit,
+    edit: data.menu.edit,
+    preferences: data.menu.preferences
     view: data.menu.view,
     toggleDarkMode: data.menu.toggleDarkMode,
     changeAccentColor: data.menu.changeAccentColor,
@@ -802,7 +804,20 @@ function createMenu(locale = 'en', isDev = false) {
           }
         }
       ]
+// TODO
     },
+    {
+      label: t.edit,
+      submenu: [
+        {
+          label: t.preferences,
+          click: () => {
+            mainWindow.webContents.send('menu-show-prefs');
+          }
+        }
+      ]
+    }
+
     {
       label: t.view,
       submenu: [

@@ -80,6 +80,7 @@ contextBridge.exposeInMainWorld('electronAPI', {
   onMenuChangeAccentColor: (callback) => ipcRenderer.on('menu-change-accent-color', callback),
   onMenuChangeLanguage: (callback) => ipcRenderer.on('menu-change-language', callback),
   onMenuShowAbout: (callback) => ipcRenderer.on('menu-show-about', callback),
+  onMenuShowPrefs: (callback) => ipcRenderer.on('menu-show-prefs', callback),
 
   // External links
   openExternal: (url) => ipcRenderer.invoke('open-external', url),

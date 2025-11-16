@@ -96,6 +96,10 @@ onMounted(() => {
       showAboutModal.value = true;
     });
 
+    window.electronAPI.onMenuShowPrefs(() =? {
+      showPreferencesModal.value = true;
+    });
+
     // Listen for update events
     window.electronAPI.onUpdateAvailable((event: any, info: any) => {
       updateInfo.value = info;
